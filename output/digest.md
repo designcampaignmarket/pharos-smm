@@ -1,9 +1,10 @@
-# Pharos Global — мониторинг · 2026-11-30 09:44 UTC
+# Pharos Global — мониторинг · 2026-11-30 13:41 UTC
 
-Новых в этом запуске: **0**
+Новых в этом запуске: **1**
 
-## Markets & Macro (28)
+## Markets & Macro (29)
 
+- **ECB** · 2026-11-30 · [Piero Cipollone: Interview with The Asian Banker](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html) 🆕
 - **ECB** · 2026-11-28 · [Boris Vujčić: Interview with Kurier](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html)
 - **ECB** · 2026-11-27 · [Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)](https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html)
 - **ECB** · 2026-11-27 · [ECB Consumer Expectations Survey results – October 2026](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html)
