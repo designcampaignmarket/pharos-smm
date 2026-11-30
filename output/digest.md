@@ -1,10 +1,10 @@
-# Pharos Global — мониторинг · 2026-11-30 17:21 UTC
+# Pharos Global — мониторинг · 2026-11-30 21:04 UTC
 
-Новых в этом запуске: **1**
+Новых в этом запуске: **0**
 
 ## Markets & Macro (30)
 
-- **ECB** · 2026-11-30 · [Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html) 🆕
+- **ECB** · 2026-11-30 · [Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html)
 - **ECB** · 2026-11-30 · [Piero Cipollone: Interview with The Asian Banker](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html)
 - **ECB** · 2026-11-28 · [Boris Vujčić: Interview with Kurier](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html)
 - **ECB** · 2026-11-27 · [Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)](https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html)
