@@ -232,11 +232,12 @@
   "https://www.bis.org/publications/fsi-insight-guidelines-counterparty-credit-risk-management-executive-summary": "2026-11-27",
   "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html": "2026-11-28",
   "https://www.bis.org/publications/project-agora-shared-programmable-platform-wholesale-cross-border-payments": "2026-11-29",
-  "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html": "2026-11-30"
+  "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html": "2026-11-30",
+  "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html": "2026-11-30"
  },
  "last_fetch": {
-  "fed": "2026-11-30T13:41:41.318743+00:00",
-  "ecb": "2026-11-30T13:41:41.318743+00:00",
+  "fed": "2026-11-30T17:21:27.095789+00:00",
+  "ecb": "2026-11-30T17:21:27.095789+00:00",
   "fsc": "2026-11-30T09:44:07.099019+00:00",
   "wb": "2026-11-29T21:04:20.899462+00:00",
   "esma": "2026-11-30T09:44:07.099019+00:00",
