@@ -1,10 +1,10 @@
-# Pharos Global — мониторинг · 2026-12-01 10:51 UTC
+# Pharos Global — мониторинг · 2026-12-01 14:25 UTC
 
 Новых в этом запуске: **1**
 
 ## Markets & Macro (31)
 
-- **ECB** · 2026-12-01 · [Piero Cipollone: Interview with The Banker](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html) 🆕
+- **ECB** · 2026-12-01 · [Piero Cipollone: Interview with The Banker](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html)
 - **ECB** · 2026-11-30 · [Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html)
 - **ECB** · 2026-11-30 · [Piero Cipollone: Interview with The Asian Banker](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html)
 - **ECB** · 2026-11-28 · [Boris Vujčić: Interview with Kurier](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html)
@@ -36,8 +36,9 @@
 - **World Bank Pink Sheet** · 2026-11-03 · [Latest Commodity Prices Published](https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf)
 - **Federal Reserve** · 2026-10-28 · [Federal Reserve issues FOMC statement](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm)
 
-## Regulation (50)
+## Regulation (51)
 
+- **ESMA News** · 2026-12-01 · [ESMA and national authorities to examine the use of AI in investment services](https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services) 🆕
 - **FSC Mauritius** · найдено 2026-12-01 · [Tsemah capital investor alert](https://www.fscmauritius.org/media/1aejuhuz/tsemah-capital-investor-alert.pdf)
 - **FSC Mauritius** · найдено 2026-12-01 · [Financial services consolidated licensing and fees amendment no 2 rules 2026](https://www.fscmauritius.org/media/mygjodii/financial-services-consolidated-licensing-and-fees-amendment-no-2-rules-2026.pdf)
 - **FSC Mauritius** · найдено 2026-12-01 · [Financial services spot commodity market and intermediaries amendment rules 2026](https://www.fscmauritius.org/media/03aijgki/financial-services-spot-commodity-market-and-intermediaries-amendment-rules-2026.pdf)
