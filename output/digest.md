@@ -1,6 +1,6 @@
-# Pharos Global — мониторинг · 2026-12-01 14:25 UTC
+# Pharos Global — мониторинг · 2026-12-01 18:14 UTC
 
-Новых в этом запуске: **1**
+Новых в этом запуске: **0**
 
 ## Markets & Macro (31)
 
@@ -38,7 +38,7 @@
 
 ## Regulation (51)
 
-- **ESMA News** · 2026-12-01 · [ESMA and national authorities to examine the use of AI in investment services](https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services) 🆕
+- **ESMA News** · 2026-12-01 · [ESMA and national authorities to examine the use of AI in investment services](https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services)
 - **FSC Mauritius** · найдено 2026-12-01 · [Tsemah capital investor alert](https://www.fscmauritius.org/media/1aejuhuz/tsemah-capital-investor-alert.pdf)
 - **FSC Mauritius** · найдено 2026-12-01 · [Financial services consolidated licensing and fees amendment no 2 rules 2026](https://www.fscmauritius.org/media/mygjodii/financial-services-consolidated-licensing-and-fees-amendment-no-2-rules-2026.pdf)
 - **FSC Mauritius** · найдено 2026-12-01 · [Financial services spot commodity market and intermediaries amendment rules 2026](https://www.fscmauritius.org/media/03aijgki/financial-services-spot-commodity-market-and-intermediaries-amendment-rules-2026.pdf)
