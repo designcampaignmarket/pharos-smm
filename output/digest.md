@@ -1,6 +1,6 @@
-# Pharos Global — мониторинг · 2026-12-01 02:12 UTC
+# Pharos Global — мониторинг · 2026-12-01 06:37 UTC
 
-Новых в этом запуске: **5**
+Новых в этом запуске: **0**
 
 ## Markets & Macro (30)
 
@@ -37,11 +37,11 @@
 
 ## Regulation (50)
 
-- **FSC Mauritius** · найдено 2026-12-01 · [Tsemah capital investor alert](https://www.fscmauritius.org/media/1aejuhuz/tsemah-capital-investor-alert.pdf) 🆕
-- **FSC Mauritius** · найдено 2026-12-01 · [Financial services consolidated licensing and fees amendment no 2 rules 2026](https://www.fscmauritius.org/media/mygjodii/financial-services-consolidated-licensing-and-fees-amendment-no-2-rules-2026.pdf) 🆕
-- **FSC Mauritius** · найдено 2026-12-01 · [Financial services spot commodity market and intermediaries amendment rules 2026](https://www.fscmauritius.org/media/03aijgki/financial-services-spot-commodity-market-and-intermediaries-amendment-rules-2026.pdf) 🆕
-- **ESMA News** · 2026-11-30 · [Joint Board of Appeal dismisses DallBogg: Life and Health AD’s appeal against EIOPA on access to documents](https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-dallbogg-life-and-health-ads-appeal-against-eiopa) 🆕
-- **ICMA** · 2026-11-30 · [ICMA publishes its latest semi-annual report on European sovereign bond market trading activity](https://www.icmagroup.org/News/news-in-brief/icma-publishes-its-latest-semi-annual-report-on-european-sovereign-bond-market-trading-activity) 🆕
+- **FSC Mauritius** · найдено 2026-12-01 · [Tsemah capital investor alert](https://www.fscmauritius.org/media/1aejuhuz/tsemah-capital-investor-alert.pdf)
+- **FSC Mauritius** · найдено 2026-12-01 · [Financial services consolidated licensing and fees amendment no 2 rules 2026](https://www.fscmauritius.org/media/mygjodii/financial-services-consolidated-licensing-and-fees-amendment-no-2-rules-2026.pdf)
+- **FSC Mauritius** · найдено 2026-12-01 · [Financial services spot commodity market and intermediaries amendment rules 2026](https://www.fscmauritius.org/media/03aijgki/financial-services-spot-commodity-market-and-intermediaries-amendment-rules-2026.pdf)
+- **ESMA News** · 2026-11-30 · [Joint Board of Appeal dismisses DallBogg: Life and Health AD’s appeal against EIOPA on access to documents](https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-dallbogg-life-and-health-ads-appeal-against-eiopa)
+- **ICMA** · 2026-11-30 · [ICMA publishes its latest semi-annual report on European sovereign bond market trading activity](https://www.icmagroup.org/News/news-in-brief/icma-publishes-its-latest-semi-annual-report-on-european-sovereign-bond-market-trading-activity)
 - **FSC Mauritius** · найдено 2026-11-26 · [Annexure 14 communiqué](https://www.fscmauritius.org/media/kzkmqp0p/annexure-14-communiqué.pdf)
 - **FSC Mauritius** · найдено 2026-11-26 · [Public notice](https://www.fscmauritius.org/media/o5kk2z3j/public-notice.pdf)
 - **FSC Mauritius** · найдено 2026-11-26 · [New authorised bank signatory regime](https://www.fscmauritius.org/media/sjrpnhe5/new-authorised-bank-signatory-regime.pdf)
