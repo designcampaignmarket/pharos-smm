@@ -261,11 +261,14 @@
   "https://www.bis.org/media-releases/20250506-bis-and-south-african-reserve-bank-invite-global-innovators-take-g20-techsprint-challenge-trust": "2026-12-01",
   "https://www.bis.org/media-releases/20250424-project-meridian-fx-shows-possibility-cross-border-linkages-fx-transactions-between-wholesale": "2026-12-01",
   "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html": "2026-12-02",
-  "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html": "2026-12-02"
+  "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html": "2026-12-02",
+  "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html": "2026-12-02",
+  "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html": "2026-12-02",
+  "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html": "2026-12-02"
  },
  "last_fetch": {
-  "fed": "2026-12-02T14:33:40.987538+00:00",
-  "ecb": "2026-12-02T14:33:40.987538+00:00",
+  "fed": "2026-12-02T18:08:03.607552+00:00",
+  "ecb": "2026-12-02T18:08:03.607552+00:00",
   "fsc": "2026-12-02T14:33:40.987538+00:00",
   "wb": "2026-12-02T02:33:39.827334+00:00",
   "esma": "2026-12-02T14:33:40.987538+00:00",
@@ -273,7 +276,7 @@
   "mica": "2026-12-01T18:14:13.054752+00:00",
   "bis": "2026-12-01T22:08:11.087750+00:00",
   "investeurope": "2026-12-01T18:14:13.054752+00:00",
-  "knightfrank": "2026-11-25T14:43:42.163756+00:00",
-  "artbasel": "2026-11-25T14:43:42.163756+00:00"
+  "knightfrank": "2026-12-02T18:08:03.607552+00:00",
+  "artbasel": "2026-12-02T18:08:03.607552+00:00"
  }
 }
