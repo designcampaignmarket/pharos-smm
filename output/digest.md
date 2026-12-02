@@ -1,10 +1,10 @@
-# Pharos Global — мониторинг · 2026-12-01 22:08 UTC
+# Pharos Global — мониторинг · 2026-12-02 02:33 UTC
 
-Новых в этом запуске: **1**
+Новых в этом запуске: **0**
 
 ## Markets & Macro (32)
 
-- **Federal Reserve** · 2026-12-01 · [Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure](https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm) 🆕
+- **Federal Reserve** · 2026-12-01 · [Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure](https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm)
 - **ECB** · 2026-12-01 · [Piero Cipollone: Interview with The Banker](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html)
 - **ECB** · 2026-11-30 · [Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html)
 - **ECB** · 2026-11-30 · [Piero Cipollone: Interview with The Asian Banker](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html)
