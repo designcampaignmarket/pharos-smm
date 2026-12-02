@@ -1,5 +1,29 @@
 [
  {
+  "title": "ECB publishes new digital euro progress report",
+  "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+  "date": "2026-12-02",
+  "first_seen": "2026-12-02",
+  "summary": "",
+  "source": "ECB",
+  "source_url": "https://www.ecb.europa.eu/rss/press.html",
+  "rubric": "Markets & Macro",
+  "asset_class": "FX & Commodities, Bonds, Digital Assets",
+  "priority": "A"
+ },
+ {
+  "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
+  "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+  "date": "2026-12-02",
+  "first_seen": "2026-12-02",
+  "summary": "",
+  "source": "ECB",
+  "source_url": "https://www.ecb.europa.eu/rss/press.html",
+  "rubric": "Markets & Macro",
+  "asset_class": "FX & Commodities, Bonds, Digital Assets",
+  "priority": "A"
+ },
+ {
   "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
   "date": "2026-12-01",

@@ -1,9 +1,11 @@
-# Pharos Global — мониторинг · 2026-12-02 06:23 UTC
+# Pharos Global — мониторинг · 2026-12-02 10:47 UTC
 
-Новых в этом запуске: **0**
+Новых в этом запуске: **2**
 
-## Markets & Macro (32)
+## Markets & Macro (34)
 
+- **ECB** · 2026-12-02 · [ECB publishes new digital euro progress report](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html) 🆕
+- **ECB** · 2026-12-02 · [Christine Lagarde: Why financial literacy matters for Europe’s future](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html) 🆕
 - **Federal Reserve** · 2026-12-01 · [Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure](https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm)
 - **ECB** · 2026-12-01 · [Piero Cipollone: Interview with The Banker](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html)
 - **ECB** · 2026-11-30 · [Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html)

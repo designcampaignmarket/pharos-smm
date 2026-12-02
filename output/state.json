@@ -259,11 +259,13 @@
   "https://www.bis.org/publications/project-pine-central-bank-open-market-operations-smart-contracts": "2026-12-01",
   "https://www.bis.org/media-releases/20250514-joint-study-explores-feasibility-central-bank-operations-using-tokenisation-and-smart-contracts": "2026-12-01",
   "https://www.bis.org/media-releases/20250506-bis-and-south-african-reserve-bank-invite-global-innovators-take-g20-techsprint-challenge-trust": "2026-12-01",
-  "https://www.bis.org/media-releases/20250424-project-meridian-fx-shows-possibility-cross-border-linkages-fx-transactions-between-wholesale": "2026-12-01"
+  "https://www.bis.org/media-releases/20250424-project-meridian-fx-shows-possibility-cross-border-linkages-fx-transactions-between-wholesale": "2026-12-01",
+  "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html": "2026-12-02",
+  "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html": "2026-12-02"
  },
  "last_fetch": {
-  "fed": "2026-12-02T06:23:14.752696+00:00",
-  "ecb": "2026-12-02T06:23:14.752696+00:00",
+  "fed": "2026-12-02T10:47:39.902054+00:00",
+  "ecb": "2026-12-02T10:47:39.902054+00:00",
   "fsc": "2026-12-02T02:33:39.827334+00:00",
   "wb": "2026-12-02T02:33:39.827334+00:00",
   "esma": "2026-12-02T02:33:39.827334+00:00",
