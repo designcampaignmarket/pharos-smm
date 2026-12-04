@@ -1,6 +1,6 @@
-# Pharos Global — мониторинг · 2026-12-04 02:39 UTC
+# Pharos Global — мониторинг · 2026-12-04 05:29 UTC
 
-Новых в этом запуске: **1**
+Новых в этом запуске: **0**
 
 ## Markets & Macro (12)
 
@@ -28,7 +28,7 @@
 
 ## Digital Assets (2)
 
-- **BIS** · 2026-12-03 · [Stablecoins and the US dollar](https://www.bis.org/publications/bulletin-141-foreign-demand-stablecoins-and-us-dollar) 🆕
+- **BIS** · 2026-12-03 · [Stablecoins and the US dollar](https://www.bis.org/publications/bulletin-141-foreign-demand-stablecoins-and-us-dollar)
 - **BIS** · 2026-11-26 · [Inflation expectations in the context of climate change and the green transition](https://www.bis.org/publications/working-paper-1399-inflation-expectations-context-climate-change-and-green-transition)
 
 ---
