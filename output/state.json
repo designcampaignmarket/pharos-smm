@@ -276,15 +276,16 @@
   "https://www.bis.org/publications/201908-faq-frequently-asked-questions-basel-iii-standardised-approach-operational-risk": "2026-12-04",
   "https://www.bis.org/media-releases/20160713-five-recommendations-ease-correspondent-banking-costs-and-concerns-cpmi": "2026-12-04",
   "https://www.bis.org/publications/correspondent-banking-final-report": "2026-12-04",
-  "https://www.bis.org/publications/cgfs-paper-56-experiences-ex-ante-appraisal-macroprudential-instruments": "2026-12-04"
+  "https://www.bis.org/publications/cgfs-paper-56-experiences-ex-ante-appraisal-macroprudential-instruments": "2026-12-04",
+  "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html": "2026-12-04"
  },
  "last_fetch": {
-  "fed": "2026-12-04T05:29:23.140624+00:00",
-  "ecb": "2026-12-04T05:29:23.140624+00:00",
-  "fsc": "2026-12-03T18:14:54.427117+00:00",
+  "fed": "2026-12-04T09:31:58.445167+00:00",
+  "ecb": "2026-12-04T09:31:58.445167+00:00",
+  "fsc": "2026-12-04T09:31:58.445167+00:00",
   "wb": "2026-12-04T05:29:23.140624+00:00",
-  "esma": "2026-12-03T18:14:54.427117+00:00",
-  "icma": "2026-12-03T18:14:54.427117+00:00",
+  "esma": "2026-12-04T09:31:58.445167+00:00",
+  "icma": "2026-12-04T09:31:58.445167+00:00",
   "mica": "2026-12-01T18:14:13.054752+00:00",
   "bis": "2026-12-04T02:39:00.497591+00:00",
   "investeurope": "2026-12-01T18:14:13.054752+00:00",

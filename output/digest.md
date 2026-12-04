@@ -1,9 +1,10 @@
-# Pharos Global — мониторинг · 2026-12-04 05:29 UTC
+# Pharos Global — мониторинг · 2026-12-04 09:31 UTC
 
-Новых в этом запуске: **0**
+Новых в этом запуске: **1**
 
-## Markets & Macro (12)
+## Markets & Macro (13)
 
+- **ECB** · 2026-12-04 · [Boris Vujčić: The AI opportunity for the euro area and the ECB](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html) 🆕
 - **ECB** · 2026-12-02 · [Boris Vujčić: Effective macroprudential policy in an uncertain world](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html)
 - **ECB** · 2026-12-02 · [Philip R. Lane: Interview with Die Zeit](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html)
 - **ECB** · 2026-12-02 · [Philip R. Lane: The euro yield curve: 2026 versus 2019](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html)
