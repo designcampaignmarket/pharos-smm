@@ -1,6 +1,6 @@
-# Pharos Global — мониторинг · 2026-12-06 01:32 UTC
+# Pharos Global — мониторинг · 2026-12-06 05:21 UTC
 
-Новых в этом запуске: **0**
+Новых в этом запуске: **2**
 
 ## Markets & Macro (11)
 
@@ -25,9 +25,11 @@
 - **ESMA News** · 2026-11-30 · [Joint Board of Appeal dismisses DallBogg: Life and Health AD’s appeal against EIOPA on access to documents](https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-dallbogg-life-and-health-ads-appeal-against-eiopa)
 - **ICMA** · 2026-11-30 · [ICMA publishes its latest semi-annual report on European sovereign bond market trading activity](https://www.icmagroup.org/News/news-in-brief/icma-publishes-its-latest-semi-annual-report-on-european-sovereign-bond-market-trading-activity)
 
-## Digital Assets (1)
+## Digital Assets (3)
 
+- **BIS** · 2026-12-03 · [Basel Committee review of prudential standard for banks’ cryptoasset exposures](https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures) 🆕
 - **BIS** · 2026-12-03 · [Stablecoins and the US dollar](https://www.bis.org/publications/bulletin-141-foreign-demand-stablecoins-and-us-dollar)
+- **BIS** · 2026-12-02 · [Monetary policy in a world of high debt: the role of the central bank’s balance sheet](https://www.bis.org/publications/working-paper-1403-monetary-policy-world-high-debt-role-central-banks-balance-sheet) 🆕
 
 ---
 Только заголовки и ссылки. Перед использованием — открыть первоисточник, сверить дату, период, юрисдикцию и статус изменения.
