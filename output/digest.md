@@ -1,6 +1,6 @@
-# Pharos Global — мониторинг · 2026-12-06 05:21 UTC
+# Pharos Global — мониторинг · 2026-12-06 09:09 UTC
 
-Новых в этом запуске: **2**
+Новых в этом запуске: **0**
 
 ## Markets & Macro (11)
 
@@ -27,9 +27,9 @@
 
 ## Digital Assets (3)
 
-- **BIS** · 2026-12-03 · [Basel Committee review of prudential standard for banks’ cryptoasset exposures](https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures) 🆕
+- **BIS** · 2026-12-03 · [Basel Committee review of prudential standard for banks’ cryptoasset exposures](https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures)
 - **BIS** · 2026-12-03 · [Stablecoins and the US dollar](https://www.bis.org/publications/bulletin-141-foreign-demand-stablecoins-and-us-dollar)
-- **BIS** · 2026-12-02 · [Monetary policy in a world of high debt: the role of the central bank’s balance sheet](https://www.bis.org/publications/working-paper-1403-monetary-policy-world-high-debt-role-central-banks-balance-sheet) 🆕
+- **BIS** · 2026-12-02 · [Monetary policy in a world of high debt: the role of the central bank’s balance sheet](https://www.bis.org/publications/working-paper-1403-monetary-policy-world-high-debt-role-central-banks-balance-sheet)
 
 ---
 Только заголовки и ссылки. Перед использованием — открыть первоисточник, сверить дату, период, юрисдикцию и статус изменения.
