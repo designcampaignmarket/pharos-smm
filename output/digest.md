@@ -1,9 +1,10 @@
-# Pharos Global — мониторинг · 2026-12-08 05:22 UTC
+# Pharos Global — мониторинг · 2026-12-08 09:30 UTC
 
 Новых в этом запуске: **1**
 
-## Markets & Macro (9)
+## Markets & Macro (10)
 
+- **ECB** · 2026-12-08 · [Philip R. Lane: Interview with Le Monde](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html) 🆕
 - **ECB** · 2026-12-04 · [Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf)
 - **ECB** · 2026-12-04 · [Boris Vujčić: The AI opportunity for the euro area and the ECB](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html)
 - **ECB** · 2026-12-02 · [Boris Vujčić: Effective macroprudential policy in an uncertain world](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html)
@@ -27,7 +28,7 @@
 
 ## Digital Assets (4)
 
-- **BIS** · 2026-12-07 · [Households’ views on digital innovation](https://www.bis.org/publications/qr-202612/households-views-digital-innovation) 🆕
+- **BIS** · 2026-12-07 · [Households’ views on digital innovation](https://www.bis.org/publications/qr-202612/households-views-digital-innovation)
 - **BIS** · 2026-12-03 · [Basel Committee review of prudential standard for banks’ cryptoasset exposures](https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures)
 - **BIS** · 2026-12-03 · [Stablecoins and the US dollar](https://www.bis.org/publications/bulletin-141-foreign-demand-stablecoins-and-us-dollar)
 - **BIS** · 2026-12-02 · [Monetary policy in a world of high debt: the role of the central bank’s balance sheet](https://www.bis.org/publications/working-paper-1403-monetary-policy-world-high-debt-role-central-banks-balance-sheet)
