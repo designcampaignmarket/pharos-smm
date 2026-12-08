@@ -286,15 +286,17 @@
   "https://www.bis.org/publications/working-paper-1402-global-long-run-quarterly-gdp-database-sources-construction-and-validation": "2026-12-06",
   "https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures": "2026-12-06",
   "https://www.bis.org/publications/risk-weight-inter-american-investment-corporation": "2026-12-06",
-  "https://www.bis.org/publications/various-technical-amendments": "2026-12-06"
+  "https://www.bis.org/publications/various-technical-amendments": "2026-12-06",
+  "https://www.fscmauritius.org/media/543pzmkw/financial-services-spot-commodity-market-and-intermediaries-rules-2024.pdf": "2026-12-08",
+  "https://www.fscmauritius.org/media/hvkptl0l/financial-services-consolidated-licensing-and-fees-rules-2008-as-at-71226.pdf": "2026-12-08"
  },
  "last_fetch": {
-  "fed": "2026-12-07T21:16:25.000439+00:00",
-  "ecb": "2026-12-07T21:16:25.000439+00:00",
-  "fsc": "2026-12-07T09:42:52.551794+00:00",
+  "fed": "2026-12-08T01:38:04.164493+00:00",
+  "ecb": "2026-12-08T01:38:04.164493+00:00",
+  "fsc": "2026-12-08T01:38:04.164493+00:00",
   "wb": "2026-12-07T13:41:22.500774+00:00",
-  "esma": "2026-12-07T09:42:52.551794+00:00",
-  "icma": "2026-12-07T09:42:52.551794+00:00",
+  "esma": "2026-12-08T01:38:04.164493+00:00",
+  "icma": "2026-12-08T01:38:04.164493+00:00",
   "mica": "2026-12-07T21:16:25.000439+00:00",
   "bis": "2026-12-06T05:21:21.183309+00:00",
   "investeurope": "2026-12-07T21:16:25.000439+00:00",
