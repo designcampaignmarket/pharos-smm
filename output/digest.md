@@ -1,6 +1,6 @@
-# Pharos Global — мониторинг · 2026-12-08 01:38 UTC
+# Pharos Global — мониторинг · 2026-12-08 05:22 UTC
 
-Новых в этом запуске: **2**
+Новых в этом запуске: **1**
 
 ## Markets & Macro (9)
 
@@ -16,8 +16,8 @@
 
 ## Regulation (8)
 
-- **FSC Mauritius** · найдено 2026-12-08 · [Financial services spot commodity market and intermediaries rules 2024](https://www.fscmauritius.org/media/543pzmkw/financial-services-spot-commodity-market-and-intermediaries-rules-2024.pdf) 🆕
-- **FSC Mauritius** · найдено 2026-12-08 · [Financial services consolidated licensing and fees rules 2008 as at 71226](https://www.fscmauritius.org/media/hvkptl0l/financial-services-consolidated-licensing-and-fees-rules-2008-as-at-71226.pdf) 🆕
+- **FSC Mauritius** · найдено 2026-12-08 · [Financial services spot commodity market and intermediaries rules 2024](https://www.fscmauritius.org/media/543pzmkw/financial-services-spot-commodity-market-and-intermediaries-rules-2024.pdf)
+- **FSC Mauritius** · найдено 2026-12-08 · [Financial services consolidated licensing and fees rules 2008 as at 71226](https://www.fscmauritius.org/media/hvkptl0l/financial-services-consolidated-licensing-and-fees-rules-2008-as-at-71226.pdf)
 - **ESMA News** · 2026-12-01 · [ESMA and national authorities to examine the use of AI in investment services](https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services)
 - **FSC Mauritius** · найдено 2026-12-01 · [Tsemah capital investor alert](https://www.fscmauritius.org/media/1aejuhuz/tsemah-capital-investor-alert.pdf)
 - **FSC Mauritius** · найдено 2026-12-01 · [Financial services consolidated licensing and fees amendment no 2 rules 2026](https://www.fscmauritius.org/media/mygjodii/financial-services-consolidated-licensing-and-fees-amendment-no-2-rules-2026.pdf)
@@ -25,8 +25,9 @@
 - **ESMA News** · 2026-11-30 · [Joint Board of Appeal dismisses DallBogg: Life and Health AD’s appeal against EIOPA on access to documents](https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-dallbogg-life-and-health-ads-appeal-against-eiopa)
 - **ICMA** · 2026-11-30 · [ICMA publishes its latest semi-annual report on European sovereign bond market trading activity](https://www.icmagroup.org/News/news-in-brief/icma-publishes-its-latest-semi-annual-report-on-european-sovereign-bond-market-trading-activity)
 
-## Digital Assets (3)
+## Digital Assets (4)
 
+- **BIS** · 2026-12-07 · [Households’ views on digital innovation](https://www.bis.org/publications/qr-202612/households-views-digital-innovation) 🆕
 - **BIS** · 2026-12-03 · [Basel Committee review of prudential standard for banks’ cryptoasset exposures](https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures)
 - **BIS** · 2026-12-03 · [Stablecoins and the US dollar](https://www.bis.org/publications/bulletin-141-foreign-demand-stablecoins-and-us-dollar)
 - **BIS** · 2026-12-02 · [Monetary policy in a world of high debt: the role of the central bank’s balance sheet](https://www.bis.org/publications/working-paper-1403-monetary-policy-world-high-debt-role-central-banks-balance-sheet)
