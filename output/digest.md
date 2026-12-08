@@ -1,10 +1,10 @@
-# Pharos Global — мониторинг · 2026-12-08 09:30 UTC
+# Pharos Global — мониторинг · 2026-12-08 13:37 UTC
 
-Новых в этом запуске: **1**
+Новых в этом запуске: **0**
 
 ## Markets & Macro (10)
 
-- **ECB** · 2026-12-08 · [Philip R. Lane: Interview with Le Monde](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html) 🆕
+- **ECB** · 2026-12-08 · [Philip R. Lane: Interview with Le Monde](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html)
 - **ECB** · 2026-12-04 · [Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf)
 - **ECB** · 2026-12-04 · [Boris Vujčić: The AI opportunity for the euro area and the ECB](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html)
 - **ECB** · 2026-12-02 · [Boris Vujčić: Effective macroprudential policy in an uncertain world](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html)
