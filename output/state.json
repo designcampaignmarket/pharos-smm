@@ -293,19 +293,22 @@
   "https://www.bis.org/publications/qr-202612/central-banks-buyers-last-resort": "2026-12-08",
   "https://www.bis.org/publications/qr-202612/households-views-digital-innovation": "2026-12-08",
   "https://www.bis.org/publications/qr-202612": "2026-12-08",
-  "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html": "2026-12-08"
+  "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html": "2026-12-08",
+  "https://www.bis.org/media-releases/20261208-basel-committee-publishes-targeted-review-principles-sound-liquidity-risk-management-and": "2026-12-09",
+  "https://www.bis.org/publications/202611-consultation-liquidity-targeted-review-principles-sound-liquidity-risk-management-and-supervision": "2026-12-09",
+  "https://theartmarket.artbasel.com/download/The-Art-Basel-and-UBS-Art-Market-Report-2026-by-Arts-Economics.pdf": "2026-12-09"
  },
  "last_fetch": {
-  "fed": "2026-12-09T10:09:22.737737+00:00",
-  "ecb": "2026-12-09T10:09:22.737737+00:00",
-  "fsc": "2026-12-09T05:54:25.442081+00:00",
-  "wb": "2026-12-08T17:25:00.110712+00:00",
-  "esma": "2026-12-09T05:54:25.442081+00:00",
-  "icma": "2026-12-09T05:54:25.442081+00:00",
-  "mica": "2026-12-07T21:16:25.000439+00:00",
-  "bis": "2026-12-08T05:22:37.021336+00:00",
-  "investeurope": "2026-12-07T21:16:25.000439+00:00",
-  "knightfrank": "2026-12-02T18:08:03.607552+00:00",
-  "artbasel": "2026-12-02T18:08:03.607552+00:00"
+  "fed": "2026-12-09T12:27:12.427524+00:00",
+  "ecb": "2026-12-09T12:27:12.427524+00:00",
+  "fsc": "2026-12-09T12:27:12.427524+00:00",
+  "wb": "2026-12-09T12:27:12.427524+00:00",
+  "esma": "2026-12-09T12:27:12.427524+00:00",
+  "icma": "2026-12-09T12:27:12.427524+00:00",
+  "mica": "2026-12-09T12:27:12.427524+00:00",
+  "bis": "2026-12-09T12:27:12.427524+00:00",
+  "investeurope": "2026-12-09T12:27:12.427524+00:00",
+  "knightfrank": "2026-12-09T12:27:12.427524+00:00",
+  "artbasel": "2026-12-09T12:27:12.427524+00:00"
  }
 }
