@@ -1,6 +1,6 @@
-# Pharos Global — мониторинг · 2026-12-09 12:27 UTC
+# Pharos Global — мониторинг · 2026-12-09 14:00 UTC
 
-Новых в этом запуске: **1**
+Новых в этом запуске: **0**
 
 ## Markets & Macro (8)
 
@@ -27,7 +27,7 @@
 
 ## Alternatives (1)
 
-- **Art Basel & UBS Art Market Report** · найдено 2026-12-09 · [The art basel and ubs art market report 2026 by arts economics](https://theartmarket.artbasel.com/download/The-Art-Basel-and-UBS-Art-Market-Report-2026-by-Arts-Economics.pdf) 🆕
+- **Art Basel & UBS Art Market Report** · найдено 2026-12-09 · [The art basel and ubs art market report 2026 by arts economics](https://theartmarket.artbasel.com/download/The-Art-Basel-and-UBS-Art-Market-Report-2026-by-Arts-Economics.pdf)
 
 ---
 Только заголовки и ссылки. Перед использованием — открыть первоисточник, сверить дату, период, юрисдикцию и статус изменения.
