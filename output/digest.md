@@ -1,20 +1,17 @@
-# Pharos Global — мониторинг · 2026-12-09 14:00 UTC
+# Pharos Global — мониторинг · 2026-12-10 06:17 UTC
 
-Новых в этом запуске: **0**
+Новых в этом запуске: **2**
 
-## Markets & Macro (8)
+## Markets & Macro (4)
 
+- **ECB** · 2026-12-09 · [Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html) 🆕
 - **ECB** · 2026-12-08 · [Philip R. Lane: Interview with Le Monde](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html)
 - **ECB** · 2026-12-04 · [Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf)
 - **ECB** · 2026-12-04 · [Boris Vujčić: The AI opportunity for the euro area and the ECB](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html)
-- **ECB** · 2026-12-02 · [Boris Vujčić: Effective macroprudential policy in an uncertain world](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html)
-- **ECB** · 2026-12-02 · [Philip R. Lane: Interview with Die Zeit](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html)
-- **ECB** · 2026-12-02 · [Philip R. Lane: The euro yield curve: 2026 versus 2019](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html)
-- **ECB** · 2026-12-02 · [ECB publishes new digital euro progress report](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html)
-- **ECB** · 2026-12-02 · [Christine Lagarde: Why financial literacy matters for Europe’s future](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html)
 
-## Regulation (2)
+## Regulation (3)
 
+- **ESMA News** · 2026-12-09 · [New EU-wide repository brings together financial education initiatives from national financial authorities](https://www.esma.europa.eu/press-news/esma-news/new-eu-wide-repository-brings-together-financial-education-initiatives) 🆕
 - **FSC Mauritius** · найдено 2026-12-08 · [Financial services spot commodity market and intermediaries rules 2024](https://www.fscmauritius.org/media/543pzmkw/financial-services-spot-commodity-market-and-intermediaries-rules-2024.pdf)
 - **FSC Mauritius** · найдено 2026-12-08 · [Financial services consolidated licensing and fees rules 2008 as at 71226](https://www.fscmauritius.org/media/hvkptl0l/financial-services-consolidated-licensing-and-fees-rules-2008-as-at-71226.pdf)
 
