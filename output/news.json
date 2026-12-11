@@ -1,5 +1,65 @@
 [
  {
+  "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+  "date": "2026-12-10",
+  "first_seen": "2026-12-11",
+  "summary": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+  "source": "Federal Reserve",
+  "source_url": "https://www.federalreserve.gov/feeds/press_all.xml",
+  "rubric": "Markets & Macro",
+  "asset_class": "FX & Commodities, Bonds",
+  "priority": "A"
+ },
+ {
+  "title": "Frank Elderson: Interview with Milano Finanza",
+  "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+  "date": "2026-12-10",
+  "first_seen": "2026-12-11",
+  "summary": "",
+  "source": "ECB",
+  "source_url": "https://www.ecb.europa.eu/rss/press.html",
+  "rubric": "Markets & Macro",
+  "asset_class": "FX & Commodities, Bonds, Digital Assets",
+  "priority": "A"
+ },
+ {
+  "title": "ESMA identifies areas for improvement in intangible assets reporting",
+  "url": "https://www.esma.europa.eu/press-news/esma-news/esma-identifies-areas-improvement-intangible-assets-reporting",
+  "date": "2026-12-10",
+  "first_seen": "2026-12-11",
+  "summary": "",
+  "source": "ESMA News",
+  "source_url": "https://www.esma.europa.eu/press-news/esma-news",
+  "rubric": "Regulation",
+  "asset_class": "Equities & Indices, Bonds",
+  "priority": "A"
+ },
+ {
+  "title": "Jimmy Kvarnström appointed Vice-Chair of ESMA",
+  "url": "https://www.esma.europa.eu/press-news/esma-news/jimmy-kvarnstrom-appointed-vice-chair-esma",
+  "date": "2026-12-10",
+  "first_seen": "2026-12-11",
+  "summary": "",
+  "source": "ESMA News",
+  "source_url": "https://www.esma.europa.eu/press-news/esma-news",
+  "rubric": "Regulation",
+  "asset_class": "Equities & Indices, Bonds",
+  "priority": "A"
+ },
+ {
+  "title": "ICMA publishes report on the future development of Hong Kong’s digital fixed income market",
+  "url": "https://www.icmagroup.org/News/news-in-brief/icma-publishes-report-on-the-future-development-of-hong-kongs-digital-fixed-income-market",
+  "date": "2026-12-10",
+  "first_seen": "2026-12-11",
+  "summary": "",
+  "source": "ICMA",
+  "source_url": "https://www.icmagroup.org/News/",
+  "rubric": "Regulation",
+  "asset_class": "Bonds",
+  "priority": "A"
+ },
+ {
   "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
   "date": "2026-12-09",

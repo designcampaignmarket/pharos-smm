@@ -1,17 +1,22 @@
-# Pharos Global — мониторинг · 2026-12-10 06:17 UTC
+# Pharos Global — мониторинг · 2026-12-11 01:37 UTC
 
-Новых в этом запуске: **2**
+Новых в этом запуске: **5**
 
-## Markets & Macro (4)
+## Markets & Macro (6)
 
-- **ECB** · 2026-12-09 · [Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html) 🆕
+- **Federal Reserve** · 2026-12-10 · [Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm) 🆕
+- **ECB** · 2026-12-10 · [Frank Elderson: Interview with Milano Finanza](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html) 🆕
+- **ECB** · 2026-12-09 · [Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html)
 - **ECB** · 2026-12-08 · [Philip R. Lane: Interview with Le Monde](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html)
 - **ECB** · 2026-12-04 · [Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf)
 - **ECB** · 2026-12-04 · [Boris Vujčić: The AI opportunity for the euro area and the ECB](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html)
 
-## Regulation (3)
+## Regulation (6)
 
-- **ESMA News** · 2026-12-09 · [New EU-wide repository brings together financial education initiatives from national financial authorities](https://www.esma.europa.eu/press-news/esma-news/new-eu-wide-repository-brings-together-financial-education-initiatives) 🆕
+- **ESMA News** · 2026-12-10 · [ESMA identifies areas for improvement in intangible assets reporting](https://www.esma.europa.eu/press-news/esma-news/esma-identifies-areas-improvement-intangible-assets-reporting) 🆕
+- **ESMA News** · 2026-12-10 · [Jimmy Kvarnström appointed Vice-Chair of ESMA](https://www.esma.europa.eu/press-news/esma-news/jimmy-kvarnstrom-appointed-vice-chair-esma) 🆕
+- **ICMA** · 2026-12-10 · [ICMA publishes report on the future development of Hong Kong’s digital fixed income market](https://www.icmagroup.org/News/news-in-brief/icma-publishes-report-on-the-future-development-of-hong-kongs-digital-fixed-income-market) 🆕
+- **ESMA News** · 2026-12-09 · [New EU-wide repository brings together financial education initiatives from national financial authorities](https://www.esma.europa.eu/press-news/esma-news/new-eu-wide-repository-brings-together-financial-education-initiatives)
 - **FSC Mauritius** · найдено 2026-12-08 · [Financial services spot commodity market and intermediaries rules 2024](https://www.fscmauritius.org/media/543pzmkw/financial-services-spot-commodity-market-and-intermediaries-rules-2024.pdf)
 - **FSC Mauritius** · найдено 2026-12-08 · [Financial services consolidated licensing and fees rules 2008 as at 71226](https://www.fscmauritius.org/media/hvkptl0l/financial-services-consolidated-licensing-and-fees-rules-2008-as-at-71226.pdf)
 
