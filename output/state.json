@@ -321,15 +321,17 @@
   "https://www.bis.org/media-releases/20201103-basel-committee-reports-g20-leaders-basel-iii-implementation": "2026-12-13",
   "https://www.bis.org/media-releases/20180409-harmonisation-critical-otc-derivatives-data-elements-other-uti-and-upi-technical-guidance": "2026-12-13",
   "https://www.bis.org/publications/harmonisation-critical-otc-derivatives-data-elements-other-uti-and-upi-technical-guidance": "2026-12-13",
-  "https://www.bis.org/media-releases/20180319-new-members-join-committee-payments-and-market-infrastructures": "2026-12-13"
+  "https://www.bis.org/media-releases/20180319-new-members-join-committee-payments-and-market-infrastructures": "2026-12-13",
+  "https://www.fscmauritius.org/media/lgiel0ri/ifb_time_attendance_and_access_control.pdf": "2026-12-14",
+  "https://www.esma.europa.eu/press-news/esma-news/esma-publishes-its-data-based-assessment-structure-eu-equity-markets": "2026-12-14"
  },
  "last_fetch": {
-  "fed": "2026-12-13T23:51:33.692403+00:00",
-  "ecb": "2026-12-13T23:51:33.692403+00:00",
-  "fsc": "2026-12-13T23:51:33.692403+00:00",
+  "fed": "2026-12-14T14:19:47.436324+00:00",
+  "ecb": "2026-12-14T14:19:47.436324+00:00",
+  "fsc": "2026-12-14T14:19:47.436324+00:00",
   "wb": "2026-12-13T23:51:33.692403+00:00",
-  "esma": "2026-12-13T23:51:33.692403+00:00",
-  "icma": "2026-12-13T23:51:33.692403+00:00",
+  "esma": "2026-12-14T14:19:47.436324+00:00",
+  "icma": "2026-12-14T14:19:47.436324+00:00",
   "mica": "2026-12-12T14:52:45.097840+00:00",
   "bis": "2026-12-13T23:51:33.692403+00:00",
   "investeurope": "2026-12-12T14:52:45.097840+00:00",
