@@ -1,18 +1,22 @@
-# Pharos Global — мониторинг · 2026-12-14 14:19 UTC
+# Pharos Global — мониторинг · 2026-12-15 12:45 UTC
 
-Новых в этом запуске: **2**
+Новых в этом запуске: **4**
 
-## Markets & Macro (4)
+## Markets & Macro (6)
 
+- **ECB** · 2026-12-14 · [ECB selects design for new euro banknotes](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html) 🆕
+- **ECB** · 2026-12-14 · [ECB adopts opinions on appointment of its future President and two Executive Board members](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html) 🆕
 - **Federal Reserve** · 2026-12-10 · [Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm)
 - **ECB** · 2026-12-10 · [Frank Elderson: Interview with Milano Finanza](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html)
 - **ECB** · 2026-12-09 · [Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html)
 - **ECB** · 2026-12-08 · [Philip R. Lane: Interview with Le Monde](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html)
 
-## Regulation (11)
+## Regulation (13)
 
-- **FSC Mauritius** · найдено 2026-12-14 · [Ifb time attendance and access control](https://www.fscmauritius.org/media/lgiel0ri/ifb_time_attendance_and_access_control.pdf) 🆕
-- **ESMA News** · 2026-12-14 · [ESMA publishes its data-based assessment of the structure of EU equity markets](https://www.esma.europa.eu/press-news/esma-news/esma-publishes-its-data-based-assessment-structure-eu-equity-markets) 🆕
+- **ESMA News** · 2026-12-15 · [ESMA calls on investors to check the status of their crypto providers](https://www.esma.europa.eu/press-news/esma-news/esma-calls-investors-check-status-their-crypto-providers) 🆕
+- **ICMA** · 2026-12-15 · [ICMA announces new Chair and Vice Chair for its Southern Africa regional committee](https://www.icmagroup.org/News/news-in-brief/icma-announces-new-chair-and-vice-chair-for-its-southern-africa-regional-committee) 🆕
+- **FSC Mauritius** · найдено 2026-12-14 · [Ifb time attendance and access control](https://www.fscmauritius.org/media/lgiel0ri/ifb_time_attendance_and_access_control.pdf)
+- **ESMA News** · 2026-12-14 · [ESMA publishes its data-based assessment of the structure of EU equity markets](https://www.esma.europa.eu/press-news/esma-news/esma-publishes-its-data-based-assessment-structure-eu-equity-markets)
 - **FSC Mauritius** · найдено 2026-12-11 · [Public consultation tokenisation of real world assets2](https://www.fscmauritius.org/media/4bepr3zm/public-consultation_tokenisation-of-real-world-assets2.pdf)
 - **FSC Mauritius** · найдено 2026-12-11 · [Notice website 1](https://www.fscmauritius.org/media/c0ukdby0/notice-website-1.pdf)
 - **ESMA News** · 2026-12-11 · [ESMA seeks market input to assess the effectiveness of the Active Account Requirement](https://www.esma.europa.eu/press-news/esma-news/esma-seeks-market-input-assess-effectiveness-active-account-requirement)
