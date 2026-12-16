@@ -1,6 +1,6 @@
-# Pharos Global — мониторинг · 2026-12-16 07:43 UTC
+# Pharos Global — мониторинг · 2026-12-16 18:58 UTC
 
-Новых в этом запуске: **3**
+Новых в этом запуске: **0**
 
 ## Markets & Macro (5)
 
@@ -12,8 +12,8 @@
 
 ## Regulation (13)
 
-- **FSC Mauritius** · найдено 2026-12-16 · [Annex c reviewed notice blackreef 101226](https://www.fscmauritius.org/media/012nk2mw/annex-c-reviewed-notice-blackreef-101226.pdf) 🆕
-- **ESMA News** · 2026-12-15 · [ESMA authorises fairCT as the Consolidated Tape Provider for bonds](https://www.esma.europa.eu/press-news/esma-news/esma-authorises-fairct-consolidated-tape-provider-bonds) 🆕
+- **FSC Mauritius** · найдено 2026-12-16 · [Annex c reviewed notice blackreef 101226](https://www.fscmauritius.org/media/012nk2mw/annex-c-reviewed-notice-blackreef-101226.pdf)
+- **ESMA News** · 2026-12-15 · [ESMA authorises fairCT as the Consolidated Tape Provider for bonds](https://www.esma.europa.eu/press-news/esma-news/esma-authorises-fairct-consolidated-tape-provider-bonds)
 - **ESMA News** · 2026-12-15 · [ESMA calls on investors to check the status of their crypto providers](https://www.esma.europa.eu/press-news/esma-news/esma-calls-investors-check-status-their-crypto-providers)
 - **ICMA** · 2026-12-15 · [ICMA announces new Chair and Vice Chair for its Southern Africa regional committee](https://www.icmagroup.org/News/news-in-brief/icma-announces-new-chair-and-vice-chair-for-its-southern-africa-regional-committee)
 - **FSC Mauritius** · найдено 2026-12-14 · [Ifb time attendance and access control](https://www.fscmauritius.org/media/lgiel0ri/ifb_time_attendance_and_access_control.pdf)
@@ -28,7 +28,7 @@
 
 ## Digital Assets (2)
 
-- **BIS** · 2026-12-15 · [Inflation, households, and central banks around the world](https://www.bis.org/publications/working-paper-1407-inflation-households-and-central-banks-around-world) 🆕
+- **BIS** · 2026-12-15 · [Inflation, households, and central banks around the world](https://www.bis.org/publications/working-paper-1407-inflation-households-and-central-banks-around-world)
 - **BIS** · 2026-12-11 · [The distributional credit channel of monetary policy: microevidence from consumer loans in Peru](https://www.bis.org/publications/ifc-working-paper-25-distributional-credit-channel-monetary-policy-microevidence-consumer-loans-peru)
 
 ## Alternatives (1)
