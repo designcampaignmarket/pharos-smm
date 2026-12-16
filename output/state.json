@@ -327,18 +327,24 @@
   "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html": "2026-12-15",
   "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html": "2026-12-15",
   "https://www.esma.europa.eu/press-news/esma-news/esma-calls-investors-check-status-their-crypto-providers": "2026-12-15",
-  "https://www.icmagroup.org/News/news-in-brief/icma-announces-new-chair-and-vice-chair-for-its-southern-africa-regional-committee": "2026-12-15"
+  "https://www.icmagroup.org/News/news-in-brief/icma-announces-new-chair-and-vice-chair-for-its-southern-africa-regional-committee": "2026-12-15",
+  "https://www.fscmauritius.org/media/012nk2mw/annex-c-reviewed-notice-blackreef-101226.pdf": "2026-12-16",
+  "https://www.esma.europa.eu/press-news/esma-news/esma-authorises-fairct-consolidated-tape-provider-bonds": "2026-12-16",
+  "https://www.bis.org/publications/working-paper-1407-inflation-households-and-central-banks-around-world": "2026-12-16",
+  "https://www.bis.org/publications/working-paper-1406-when-tariff-announcement-is-not-trade-shock-evidence-fx-trading-around-the-liberation-day": "2026-12-16",
+  "https://www.bis.org/publications/202612-implementation-reports-regulatory-consistency-assessment-programme-rcap--assessment-basel-iii-credit": "2026-12-16",
+  "https://www.bis.org/media-releases/20261215-basel-committee-finds-hong-kong-sar-compliant-basel-iii-credit-and-operational-risk-weighted": "2026-12-16"
  },
  "last_fetch": {
-  "fed": "2026-12-15T12:45:22.025861+00:00",
-  "ecb": "2026-12-15T12:45:22.025861+00:00",
-  "fsc": "2026-12-15T12:45:22.025861+00:00",
+  "fed": "2026-12-16T07:43:13.861900+00:00",
+  "ecb": "2026-12-16T07:43:13.861900+00:00",
+  "fsc": "2026-12-16T07:43:13.861900+00:00",
   "wb": "2026-12-15T12:45:22.025861+00:00",
-  "esma": "2026-12-15T12:45:22.025861+00:00",
-  "icma": "2026-12-15T12:45:22.025861+00:00",
-  "mica": "2026-12-12T14:52:45.097840+00:00",
-  "bis": "2026-12-13T23:51:33.692403+00:00",
-  "investeurope": "2026-12-12T14:52:45.097840+00:00",
+  "esma": "2026-12-16T07:43:13.861900+00:00",
+  "icma": "2026-12-16T07:43:13.861900+00:00",
+  "mica": "2026-12-16T07:43:13.861900+00:00",
+  "bis": "2026-12-16T07:43:13.861900+00:00",
+  "investeurope": "2026-12-16T07:43:13.861900+00:00",
   "knightfrank": "2026-12-09T12:27:12.427524+00:00",
   "artbasel": "2026-12-09T12:27:12.427524+00:00"
  }

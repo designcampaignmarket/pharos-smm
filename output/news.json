@@ -1,5 +1,41 @@
 [
  {
+  "title": "Annex c reviewed notice blackreef 101226",
+  "url": "https://www.fscmauritius.org/media/012nk2mw/annex-c-reviewed-notice-blackreef-101226.pdf",
+  "date": null,
+  "first_seen": "2026-12-16",
+  "summary": "",
+  "source": "FSC Mauritius",
+  "source_url": "https://www.fscmauritius.org/media-corner/communiques-press-releases",
+  "rubric": "Regulation",
+  "asset_class": "",
+  "priority": "A"
+ },
+ {
+  "title": "ESMA authorises fairCT as the Consolidated Tape Provider for bonds",
+  "url": "https://www.esma.europa.eu/press-news/esma-news/esma-authorises-fairct-consolidated-tape-provider-bonds",
+  "date": "2026-12-15",
+  "first_seen": "2026-12-16",
+  "summary": "",
+  "source": "ESMA News",
+  "source_url": "https://www.esma.europa.eu/press-news/esma-news",
+  "rubric": "Regulation",
+  "asset_class": "Equities & Indices, Bonds",
+  "priority": "A"
+ },
+ {
+  "title": "Inflation, households, and central banks around the world",
+  "url": "https://www.bis.org/publications/working-paper-1407-inflation-households-and-central-banks-around-world",
+  "date": "2026-12-15",
+  "first_seen": "2026-12-16",
+  "summary": "",
+  "source": "BIS",
+  "source_url": "https://www.bis.org/",
+  "rubric": "Digital Assets",
+  "asset_class": "Digital Assets, Bonds",
+  "priority": "B"
+ },
+ {
   "title": "ECB selects design for new euro banknotes",
   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
   "date": "2026-12-14",
