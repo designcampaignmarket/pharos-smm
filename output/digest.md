@@ -1,6 +1,6 @@
-# Pharos Global — мониторинг · 2026-12-17 01:26 UTC
+# Pharos Global — мониторинг · 2026-12-17 11:00 UTC
 
-Новых в этом запуске: **4**
+Новых в этом запуске: **0**
 
 ## Markets & Macro (5)
 
@@ -12,10 +12,10 @@
 
 ## Regulation (17)
 
-- **FSC Mauritius** · найдено 2026-12-17 · [Securities complaints handling by investment dealers rules 2026](https://www.fscmauritius.org/media/alkmvjae/securities-complaints-handling-by-investment-dealers-rules-2026.pdf) 🆕
-- **ESMA News** · 2026-12-16 · [ESMA signs Memorandum of Understanding with the International Financial Services Centres Authority](https://www.esma.europa.eu/press-news/esma-news/esma-signs-memorandum-understanding-international-financial-services-centres) 🆕
-- **ESMA News** · 2026-12-16 · [EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process](https://www.esma.europa.eu/press-news/esma-news/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their) 🆕
-- **ESMA News** · 2026-12-16 · [ESMA strengthens risk-based supervision to support simplification across the EU](https://www.esma.europa.eu/press-news/esma-news/esma-strengthens-risk-based-supervision-support-simplification-across-eu) 🆕
+- **FSC Mauritius** · найдено 2026-12-17 · [Securities complaints handling by investment dealers rules 2026](https://www.fscmauritius.org/media/alkmvjae/securities-complaints-handling-by-investment-dealers-rules-2026.pdf)
+- **ESMA News** · 2026-12-16 · [ESMA signs Memorandum of Understanding with the International Financial Services Centres Authority](https://www.esma.europa.eu/press-news/esma-news/esma-signs-memorandum-understanding-international-financial-services-centres)
+- **ESMA News** · 2026-12-16 · [EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process](https://www.esma.europa.eu/press-news/esma-news/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their)
+- **ESMA News** · 2026-12-16 · [ESMA strengthens risk-based supervision to support simplification across the EU](https://www.esma.europa.eu/press-news/esma-news/esma-strengthens-risk-based-supervision-support-simplification-across-eu)
 - **FSC Mauritius** · найдено 2026-12-16 · [Annex c reviewed notice blackreef 101226](https://www.fscmauritius.org/media/012nk2mw/annex-c-reviewed-notice-blackreef-101226.pdf)
 - **ESMA News** · 2026-12-15 · [ESMA authorises fairCT as the Consolidated Tape Provider for bonds](https://www.esma.europa.eu/press-news/esma-news/esma-authorises-fairct-consolidated-tape-provider-bonds)
 - **ESMA News** · 2026-12-15 · [ESMA calls on investors to check the status of their crypto providers](https://www.esma.europa.eu/press-news/esma-news/esma-calls-investors-check-status-their-crypto-providers)
