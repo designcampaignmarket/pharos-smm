@@ -1,9 +1,11 @@
-# Pharos Global — мониторинг · 2026-12-17 11:00 UTC
+# Pharos Global — мониторинг · 2026-12-17 17:56 UTC
 
-Новых в этом запуске: **0**
+Новых в этом запуске: **2**
 
-## Markets & Macro (5)
+## Markets & Macro (7)
 
+- **ECB** · 2026-12-17 · [Christine Lagarde, Boris Vujčić: Monetary policy statement](https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html) 🆕
+- **ECB** · 2026-12-17 · [Monetary policy decisions](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html) 🆕
 - **ECB** · 2026-12-14 · [ECB selects design for new euro banknotes](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html)
 - **ECB** · 2026-12-14 · [ECB adopts opinions on appointment of its future President and two Executive Board members](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html)
 - **Federal Reserve** · 2026-12-10 · [Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm)
