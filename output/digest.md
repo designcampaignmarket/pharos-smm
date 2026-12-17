@@ -1,6 +1,6 @@
-# Pharos Global — мониторинг · 2026-12-16 18:58 UTC
+# Pharos Global — мониторинг · 2026-12-17 01:26 UTC
 
-Новых в этом запуске: **0**
+Новых в этом запуске: **4**
 
 ## Markets & Macro (5)
 
@@ -10,8 +10,12 @@
 - **ECB** · 2026-12-10 · [Frank Elderson: Interview with Milano Finanza](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html)
 - **ECB** · 2026-12-09 · [Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html)
 
-## Regulation (13)
+## Regulation (17)
 
+- **FSC Mauritius** · найдено 2026-12-17 · [Securities complaints handling by investment dealers rules 2026](https://www.fscmauritius.org/media/alkmvjae/securities-complaints-handling-by-investment-dealers-rules-2026.pdf) 🆕
+- **ESMA News** · 2026-12-16 · [ESMA signs Memorandum of Understanding with the International Financial Services Centres Authority](https://www.esma.europa.eu/press-news/esma-news/esma-signs-memorandum-understanding-international-financial-services-centres) 🆕
+- **ESMA News** · 2026-12-16 · [EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process](https://www.esma.europa.eu/press-news/esma-news/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their) 🆕
+- **ESMA News** · 2026-12-16 · [ESMA strengthens risk-based supervision to support simplification across the EU](https://www.esma.europa.eu/press-news/esma-news/esma-strengthens-risk-based-supervision-support-simplification-across-eu) 🆕
 - **FSC Mauritius** · найдено 2026-12-16 · [Annex c reviewed notice blackreef 101226](https://www.fscmauritius.org/media/012nk2mw/annex-c-reviewed-notice-blackreef-101226.pdf)
 - **ESMA News** · 2026-12-15 · [ESMA authorises fairCT as the Consolidated Tape Provider for bonds](https://www.esma.europa.eu/press-news/esma-news/esma-authorises-fairct-consolidated-tape-provider-bonds)
 - **ESMA News** · 2026-12-15 · [ESMA calls on investors to check the status of their crypto providers](https://www.esma.europa.eu/press-news/esma-news/esma-calls-investors-check-status-their-crypto-providers)
@@ -30,10 +34,6 @@
 
 - **BIS** · 2026-12-15 · [Inflation, households, and central banks around the world](https://www.bis.org/publications/working-paper-1407-inflation-households-and-central-banks-around-world)
 - **BIS** · 2026-12-11 · [The distributional credit channel of monetary policy: microevidence from consumer loans in Peru](https://www.bis.org/publications/ifc-working-paper-25-distributional-credit-channel-monetary-policy-microevidence-consumer-loans-peru)
-
-## Alternatives (1)
-
-- **Art Basel & UBS Art Market Report** · найдено 2026-12-09 · [The art basel and ubs art market report 2026 by arts economics](https://theartmarket.artbasel.com/download/The-Art-Basel-and-UBS-Art-Market-Report-2026-by-Arts-Economics.pdf)
 
 ---
 Только заголовки и ссылки. Перед использованием — открыть первоисточник, сверить дату, период, юрисдикцию и статус изменения.
