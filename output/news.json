@@ -1,5 +1,65 @@
 [
  {
+  "title": "ECB wage tracker at 2.7% in 2027",
+  "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+  "date": "2026-12-18",
+  "first_seen": "2026-12-18",
+  "summary": "",
+  "source": "ECB",
+  "source_url": "https://www.ecb.europa.eu/rss/press.html",
+  "rubric": "Markets & Macro",
+  "asset_class": "FX & Commodities, Bonds, Digital Assets",
+  "priority": "A"
+ },
+ {
+  "title": "New Q&As available",
+  "url": "https://www.esma.europa.eu/press-news/esma-news/new-qas-available-28",
+  "date": "2026-12-18",
+  "first_seen": "2026-12-18",
+  "summary": "",
+  "source": "ESMA News",
+  "source_url": "https://www.esma.europa.eu/press-news/esma-news",
+  "rubric": "Regulation",
+  "asset_class": "Equities & Indices, Bonds",
+  "priority": "A"
+ },
+ {
+  "title": "Exchange rates in a changing global landscape",
+  "url": "https://www.bis.org/publications/bulletin-145-exchange-rates-changing-global-landscape",
+  "date": "2026-12-18",
+  "first_seen": "2026-12-18",
+  "summary": "",
+  "source": "BIS",
+  "source_url": "https://www.bis.org/",
+  "rubric": "Digital Assets",
+  "asset_class": "Digital Assets, Bonds",
+  "priority": "B"
+ },
+ {
+  "title": "What's in a name? Defining private credit",
+  "url": "https://www.bis.org/publications/bulletin-144-whats-name-defining-private-credit",
+  "date": "2026-12-17",
+  "first_seen": "2026-12-18",
+  "summary": "",
+  "source": "BIS",
+  "source_url": "https://www.bis.org/",
+  "rubric": "Digital Assets",
+  "asset_class": "Digital Assets, Bonds",
+  "priority": "B"
+ },
+ {
+  "title": "Setting the foundation – results of the 2025 BIS survey on tokenisation, retail central bank digital currencies and crypto",
+  "url": "https://www.bis.org/publications/cpmi-brief-14-setting-foundation---results-2025-bis-survey-tokenisation--retail-central-bank-digital",
+  "date": "2026-12-18",
+  "first_seen": "2026-12-18",
+  "summary": "",
+  "source": "BIS",
+  "source_url": "https://www.bis.org/",
+  "rubric": "Digital Assets",
+  "asset_class": "Digital Assets, Bonds",
+  "priority": "B"
+ },
+ {
   "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
   "date": "2026-12-17",
