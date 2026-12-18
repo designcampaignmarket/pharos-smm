@@ -1,10 +1,10 @@
-# Pharos Global — мониторинг · 2026-12-18 15:04 UTC
+# Pharos Global — мониторинг · 2026-12-18 20:34 UTC
 
-Новых в этом запуске: **5**
+Новых в этом запуске: **0**
 
 ## Markets & Macro (8)
 
-- **ECB** · 2026-12-18 · [ECB wage tracker at 2.7% in 2027](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html) 🆕
+- **ECB** · 2026-12-18 · [ECB wage tracker at 2.7% in 2027](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html)
 - **Federal Reserve** · 2026-12-17 · [Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm)
 - **ECB** · 2026-12-17 · [Christine Lagarde, Boris Vujčić: Monetary policy statement](https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html)
 - **ECB** · 2026-12-17 · [Monetary policy decisions](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html)
@@ -15,7 +15,7 @@
 
 ## Regulation (17)
 
-- **ESMA News** · 2026-12-18 · [New Q&As available](https://www.esma.europa.eu/press-news/esma-news/new-qas-available-28) 🆕
+- **ESMA News** · 2026-12-18 · [New Q&As available](https://www.esma.europa.eu/press-news/esma-news/new-qas-available-28)
 - **FSC Mauritius** · найдено 2026-12-17 · [Securities complaints handling by investment dealers rules 2026](https://www.fscmauritius.org/media/alkmvjae/securities-complaints-handling-by-investment-dealers-rules-2026.pdf)
 - **ESMA News** · 2026-12-16 · [ESMA signs Memorandum of Understanding with the International Financial Services Centres Authority](https://www.esma.europa.eu/press-news/esma-news/esma-signs-memorandum-understanding-international-financial-services-centres)
 - **ESMA News** · 2026-12-16 · [EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process](https://www.esma.europa.eu/press-news/esma-news/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their)
@@ -35,9 +35,9 @@
 
 ## Digital Assets (5)
 
-- **BIS** · 2026-12-18 · [Exchange rates in a changing global landscape](https://www.bis.org/publications/bulletin-145-exchange-rates-changing-global-landscape) 🆕
-- **BIS** · 2026-12-18 · [Setting the foundation – results of the 2025 BIS survey on tokenisation, retail central bank digital currencies and crypto](https://www.bis.org/publications/cpmi-brief-14-setting-foundation---results-2025-bis-survey-tokenisation--retail-central-bank-digital) 🆕
-- **BIS** · 2026-12-17 · [What's in a name? Defining private credit](https://www.bis.org/publications/bulletin-144-whats-name-defining-private-credit) 🆕
+- **BIS** · 2026-12-18 · [Exchange rates in a changing global landscape](https://www.bis.org/publications/bulletin-145-exchange-rates-changing-global-landscape)
+- **BIS** · 2026-12-18 · [Setting the foundation – results of the 2025 BIS survey on tokenisation, retail central bank digital currencies and crypto](https://www.bis.org/publications/cpmi-brief-14-setting-foundation---results-2025-bis-survey-tokenisation--retail-central-bank-digital)
+- **BIS** · 2026-12-17 · [What's in a name? Defining private credit](https://www.bis.org/publications/bulletin-144-whats-name-defining-private-credit)
 - **BIS** · 2026-12-15 · [Inflation, households, and central banks around the world](https://www.bis.org/publications/working-paper-1407-inflation-households-and-central-banks-around-world)
 - **BIS** · 2026-12-11 · [The distributional credit channel of monetary policy: microevidence from consumer loans in Peru](https://www.bis.org/publications/ifc-working-paper-25-distributional-credit-channel-monetary-policy-microevidence-consumer-loans-peru)
 
