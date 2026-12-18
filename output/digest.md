@@ -1,19 +1,18 @@
-# Pharos Global — мониторинг · 2026-12-17 23:40 UTC
+# Pharos Global — мониторинг · 2026-12-18 05:30 UTC
 
-Новых в этом запуске: **1**
+Новых в этом запуске: **0**
 
-## Markets & Macro (8)
+## Markets & Macro (7)
 
-- **Federal Reserve** · 2026-12-17 · [Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm) 🆕
+- **Federal Reserve** · 2026-12-17 · [Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm)
 - **ECB** · 2026-12-17 · [Christine Lagarde, Boris Vujčić: Monetary policy statement](https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html)
 - **ECB** · 2026-12-17 · [Monetary policy decisions](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html)
 - **ECB** · 2026-12-14 · [ECB selects design for new euro banknotes](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html)
 - **ECB** · 2026-12-14 · [ECB adopts opinions on appointment of its future President and two Executive Board members](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html)
 - **Federal Reserve** · 2026-12-10 · [Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm)
 - **ECB** · 2026-12-10 · [Frank Elderson: Interview with Milano Finanza](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html)
-- **ECB** · 2026-12-09 · [Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html)
 
-## Regulation (17)
+## Regulation (16)
 
 - **FSC Mauritius** · найдено 2026-12-17 · [Securities complaints handling by investment dealers rules 2026](https://www.fscmauritius.org/media/alkmvjae/securities-complaints-handling-by-investment-dealers-rules-2026.pdf)
 - **ESMA News** · 2026-12-16 · [ESMA signs Memorandum of Understanding with the International Financial Services Centres Authority](https://www.esma.europa.eu/press-news/esma-news/esma-signs-memorandum-understanding-international-financial-services-centres)
@@ -31,7 +30,6 @@
 - **ESMA News** · 2026-12-10 · [ESMA identifies areas for improvement in intangible assets reporting](https://www.esma.europa.eu/press-news/esma-news/esma-identifies-areas-improvement-intangible-assets-reporting)
 - **ESMA News** · 2026-12-10 · [Jimmy Kvarnström appointed Vice-Chair of ESMA](https://www.esma.europa.eu/press-news/esma-news/jimmy-kvarnstrom-appointed-vice-chair-esma)
 - **ICMA** · 2026-12-10 · [ICMA publishes report on the future development of Hong Kong’s digital fixed income market](https://www.icmagroup.org/News/news-in-brief/icma-publishes-report-on-the-future-development-of-hong-kongs-digital-fixed-income-market)
-- **ESMA News** · 2026-12-09 · [New EU-wide repository brings together financial education initiatives from national financial authorities](https://www.esma.europa.eu/press-news/esma-news/new-eu-wide-repository-brings-together-financial-education-initiatives)
 
 ## Digital Assets (2)
 
