@@ -1,6 +1,6 @@
-# Pharos Global — мониторинг · 2026-12-19 05:21 UTC
+# Pharos Global — мониторинг · 2026-12-19 14:15 UTC
 
-Новых в этом запуске: **2**
+Новых в этом запуске: **0**
 
 ## Markets & Macro (6)
 
@@ -13,8 +13,8 @@
 
 ## Regulation (13)
 
-- **ESMA News** · 2026-12-18 · [ESMA consults on strengthening CSD default management](https://www.esma.europa.eu/press-news/esma-news/esma-consults-strengthening-csd-default-management) 🆕
-- **ICMA** · 2026-12-18 · [ICMA and ISLA Welcome Finalised U.S. Basel III Rules Recognising Modular Cross-Product Netting](https://www.icmagroup.org/News/news-in-brief/icma-and-isla-welcome-finalised-u-s-basel-iii-rules-recognising-modular-cross-product-netting) 🆕
+- **ESMA News** · 2026-12-18 · [ESMA consults on strengthening CSD default management](https://www.esma.europa.eu/press-news/esma-news/esma-consults-strengthening-csd-default-management)
+- **ICMA** · 2026-12-18 · [ICMA and ISLA Welcome Finalised U.S. Basel III Rules Recognising Modular Cross-Product Netting](https://www.icmagroup.org/News/news-in-brief/icma-and-isla-welcome-finalised-u-s-basel-iii-rules-recognising-modular-cross-product-netting)
 - **ESMA News** · 2026-12-18 · [New Q&As available](https://www.esma.europa.eu/press-news/esma-news/new-qas-available-28)
 - **FSC Mauritius** · найдено 2026-12-17 · [Securities complaints handling by investment dealers rules 2026](https://www.fscmauritius.org/media/alkmvjae/securities-complaints-handling-by-investment-dealers-rules-2026.pdf)
 - **ESMA News** · 2026-12-16 · [ESMA signs Memorandum of Understanding with the International Financial Services Centres Authority](https://www.esma.europa.eu/press-news/esma-news/esma-signs-memorandum-understanding-international-financial-services-centres)
