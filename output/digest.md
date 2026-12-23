@@ -1,8 +1,8 @@
-# Pharos Global — мониторинг · 2026-12-22 19:24 UTC
+# Pharos Global — мониторинг · 2026-12-23 00:31 UTC
 
-Новых в этом запуске: **0**
+Новых в этом запуске: **3**
 
-## Markets & Macro (10)
+## Markets & Macro (8)
 
 - **Federal Reserve** · 2026-12-21 · [Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm)
 - **ECB** · 2026-12-21 · [ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html)
@@ -12,11 +12,11 @@
 - **Federal Reserve** · 2026-12-17 · [Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm)
 - **ECB** · 2026-12-17 · [Christine Lagarde, Boris Vujčić: Monetary policy statement](https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html)
 - **ECB** · 2026-12-17 · [Monetary policy decisions](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html)
-- **ECB** · 2026-12-14 · [ECB selects design for new euro banknotes](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html)
-- **ECB** · 2026-12-14 · [ECB adopts opinions on appointment of its future President and two Executive Board members](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html)
 
 ## Regulation (15)
 
+- **FSC Mauritius** · найдено 2026-12-23 · [Communiqué rulesforcomplaintshandling](https://www.fscmauritius.org/media/nqsf3kwa/communiqué_rulesforcomplaintshandling.pdf) 🆕
+- **ESMA News** · 2026-12-22 · [Joint Board of Appeal dismisses InterXion HeadQuarters B.V.’s appeal against the ESAs on DORA designation](https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-interxion-headquarters-bvs-appeal-against-esas) 🆕
 - **FSC Mauritius** · найдено 2026-12-21 · [Advert analyst dec 2026](https://www.fscmauritius.org/media/2q3jcpek/advert_analyst-dec-2026.pdf)
 - **ESMA News** · 2026-12-21 · [ESMA publishes updated guidance on MiFIR transparency requirements](https://www.esma.europa.eu/press-news/esma-news/esma-publishes-updated-guidance-mifir-transparency-requirements)
 - **ESMA News** · 2026-12-21 · [MMF stress test parameters now available](https://www.esma.europa.eu/press-news/esma-news/mmf-stress-test-parameters-now-available)
@@ -30,11 +30,10 @@
 - **ESMA News** · 2026-12-16 · [ESMA strengthens risk-based supervision to support simplification across the EU](https://www.esma.europa.eu/press-news/esma-news/esma-strengthens-risk-based-supervision-support-simplification-across-eu)
 - **FSC Mauritius** · найдено 2026-12-16 · [Annex c reviewed notice blackreef 101226](https://www.fscmauritius.org/media/012nk2mw/annex-c-reviewed-notice-blackreef-101226.pdf)
 - **ESMA News** · 2026-12-15 · [ESMA authorises fairCT as the Consolidated Tape Provider for bonds](https://www.esma.europa.eu/press-news/esma-news/esma-authorises-fairct-consolidated-tape-provider-bonds)
-- **ESMA News** · 2026-12-15 · [ESMA calls on investors to check the status of their crypto providers](https://www.esma.europa.eu/press-news/esma-news/esma-calls-investors-check-status-their-crypto-providers)
-- **ICMA** · 2026-12-15 · [ICMA announces new Chair and Vice Chair for its Southern Africa regional committee](https://www.icmagroup.org/News/news-in-brief/icma-announces-new-chair-and-vice-chair-for-its-southern-africa-regional-committee)
 
-## Digital Assets (4)
+## Digital Assets (5)
 
+- **BIS** · 2026-12-21 · [Paper 179 stablecoin 101 a sectoral analysis across regulatory regimes](https://www.bis.org/publications/paper-179-stablecoin-101-a-sectoral-analysis-across-regulatory-regimes) 🆕
 - **BIS** · 2026-12-18 · [Exchange rates in a changing global landscape](https://www.bis.org/publications/bulletin-145-exchange-rates-changing-global-landscape)
 - **BIS** · 2026-12-18 · [Setting the foundation – results of the 2025 BIS survey on tokenisation, retail central bank digital currencies and crypto](https://www.bis.org/publications/cpmi-brief-14-setting-foundation---results-2025-bis-survey-tokenisation--retail-central-bank-digital)
 - **BIS** · 2026-12-17 · [What's in a name? Defining private credit](https://www.bis.org/publications/bulletin-144-whats-name-defining-private-credit)
