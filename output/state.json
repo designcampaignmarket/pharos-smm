@@ -374,19 +374,21 @@
   "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm": "2026-12-22",
   "https://www.fscmauritius.org/media/nqsf3kwa/communiqué_rulesforcomplaintshandling.pdf": "2026-12-23",
   "https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-interxion-headquarters-bvs-appeal-against-esas": "2026-12-23",
-  "https://www.bis.org/publications/paper-179-stablecoin-101-a-sectoral-analysis-across-regulatory-regimes": "2026-12-23"
+  "https://www.bis.org/publications/paper-179-stablecoin-101-a-sectoral-analysis-across-regulatory-regimes": "2026-12-23",
+  "https://www.fscmauritius.org/media/35wdm30k/early-closure.pdf": "2026-12-23",
+  "https://www.esma.europa.eu/press-news/esma-news/esmas-latest-spotlight-markets-newsletter-brings-2026-close": "2026-12-23"
  },
  "last_fetch": {
-  "fed": "2026-12-23T11:33:37.018165+00:00",
-  "ecb": "2026-12-23T11:33:37.018165+00:00",
-  "fsc": "2026-12-23T00:31:40.861861+00:00",
+  "fed": "2026-12-23T19:03:24.432094+00:00",
+  "ecb": "2026-12-23T19:03:24.432094+00:00",
+  "fsc": "2026-12-23T19:03:24.432094+00:00",
   "wb": "2026-12-22T19:24:29.167298+00:00",
-  "esma": "2026-12-23T00:31:40.861861+00:00",
-  "icma": "2026-12-23T00:31:40.861861+00:00",
+  "esma": "2026-12-23T19:03:24.432094+00:00",
+  "icma": "2026-12-23T19:03:24.432094+00:00",
   "mica": "2026-12-22T19:24:29.167298+00:00",
   "bis": "2026-12-23T00:31:40.861861+00:00",
   "investeurope": "2026-12-22T19:24:29.167298+00:00",
-  "knightfrank": "2026-12-16T18:58:35.985813+00:00",
-  "artbasel": "2026-12-16T18:58:35.985813+00:00"
+  "knightfrank": "2026-12-23T19:03:24.432094+00:00",
+  "artbasel": "2026-12-23T19:03:24.432094+00:00"
  }
 }

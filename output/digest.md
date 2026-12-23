@@ -1,6 +1,6 @@
-# Pharos Global — мониторинг · 2026-12-23 11:33 UTC
+# Pharos Global — мониторинг · 2026-12-23 19:03 UTC
 
-Новых в этом запуске: **0**
+Новых в этом запуске: **1**
 
 ## Markets & Macro (8)
 
@@ -13,8 +13,9 @@
 - **ECB** · 2026-12-17 · [Christine Lagarde, Boris Vujčić: Monetary policy statement](https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html)
 - **ECB** · 2026-12-17 · [Monetary policy decisions](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html)
 
-## Regulation (15)
+## Regulation (16)
 
+- **FSC Mauritius** · найдено 2026-12-23 · [Early closure](https://www.fscmauritius.org/media/35wdm30k/early-closure.pdf) 🆕
 - **FSC Mauritius** · найдено 2026-12-23 · [Communiqué rulesforcomplaintshandling](https://www.fscmauritius.org/media/nqsf3kwa/communiqué_rulesforcomplaintshandling.pdf)
 - **ESMA News** · 2026-12-22 · [Joint Board of Appeal dismisses InterXion HeadQuarters B.V.’s appeal against the ESAs on DORA designation](https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-interxion-headquarters-bvs-appeal-against-esas)
 - **FSC Mauritius** · найдено 2026-12-21 · [Advert analyst dec 2026](https://www.fscmauritius.org/media/2q3jcpek/advert_analyst-dec-2026.pdf)
