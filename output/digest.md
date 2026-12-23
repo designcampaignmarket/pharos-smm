@@ -1,6 +1,6 @@
-# Pharos Global — мониторинг · 2026-12-23 00:31 UTC
+# Pharos Global — мониторинг · 2026-12-23 11:33 UTC
 
-Новых в этом запуске: **3**
+Новых в этом запуске: **0**
 
 ## Markets & Macro (8)
 
@@ -15,8 +15,8 @@
 
 ## Regulation (15)
 
-- **FSC Mauritius** · найдено 2026-12-23 · [Communiqué rulesforcomplaintshandling](https://www.fscmauritius.org/media/nqsf3kwa/communiqué_rulesforcomplaintshandling.pdf) 🆕
-- **ESMA News** · 2026-12-22 · [Joint Board of Appeal dismisses InterXion HeadQuarters B.V.’s appeal against the ESAs on DORA designation](https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-interxion-headquarters-bvs-appeal-against-esas) 🆕
+- **FSC Mauritius** · найдено 2026-12-23 · [Communiqué rulesforcomplaintshandling](https://www.fscmauritius.org/media/nqsf3kwa/communiqué_rulesforcomplaintshandling.pdf)
+- **ESMA News** · 2026-12-22 · [Joint Board of Appeal dismisses InterXion HeadQuarters B.V.’s appeal against the ESAs on DORA designation](https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-interxion-headquarters-bvs-appeal-against-esas)
 - **FSC Mauritius** · найдено 2026-12-21 · [Advert analyst dec 2026](https://www.fscmauritius.org/media/2q3jcpek/advert_analyst-dec-2026.pdf)
 - **ESMA News** · 2026-12-21 · [ESMA publishes updated guidance on MiFIR transparency requirements](https://www.esma.europa.eu/press-news/esma-news/esma-publishes-updated-guidance-mifir-transparency-requirements)
 - **ESMA News** · 2026-12-21 · [MMF stress test parameters now available](https://www.esma.europa.eu/press-news/esma-news/mmf-stress-test-parameters-now-available)
@@ -33,7 +33,7 @@
 
 ## Digital Assets (5)
 
-- **BIS** · 2026-12-21 · [Paper 179 stablecoin 101 a sectoral analysis across regulatory regimes](https://www.bis.org/publications/paper-179-stablecoin-101-a-sectoral-analysis-across-regulatory-regimes) 🆕
+- **BIS** · 2026-12-21 · [Paper 179 stablecoin 101 a sectoral analysis across regulatory regimes](https://www.bis.org/publications/paper-179-stablecoin-101-a-sectoral-analysis-across-regulatory-regimes)
 - **BIS** · 2026-12-18 · [Exchange rates in a changing global landscape](https://www.bis.org/publications/bulletin-145-exchange-rates-changing-global-landscape)
 - **BIS** · 2026-12-18 · [Setting the foundation – results of the 2025 BIS survey on tokenisation, retail central bank digital currencies and crypto](https://www.bis.org/publications/cpmi-brief-14-setting-foundation---results-2025-bis-survey-tokenisation--retail-central-bank-digital)
 - **BIS** · 2026-12-17 · [What's in a name? Defining private credit](https://www.bis.org/publications/bulletin-144-whats-name-defining-private-credit)
