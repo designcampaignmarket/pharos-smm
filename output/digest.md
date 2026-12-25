@@ -1,8 +1,8 @@
-# Pharos Global — мониторинг · 2026-12-24 18:50 UTC
+# Pharos Global — мониторинг · 2026-12-25 00:19 UTC
 
 Новых в этом запуске: **0**
 
-## Markets & Macro (9)
+## Markets & Macro (6)
 
 - **ECB** · 2026-12-24 · [Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html)
 - **Federal Reserve** · 2026-12-21 · [Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm)
@@ -10,11 +10,8 @@
 - **ECB** · 2026-12-21 · [Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html)
 - **ECB** · 2026-12-21 · [Philip R. Lane: The December 2026 monetary policy decision](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf)
 - **ECB** · 2026-12-18 · [ECB wage tracker at 2.7% in 2027](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html)
-- **Federal Reserve** · 2026-12-17 · [Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm)
-- **ECB** · 2026-12-17 · [Christine Lagarde, Boris Vujčić: Monetary policy statement](https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html)
-- **ECB** · 2026-12-17 · [Monetary policy decisions](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html)
 
-## Regulation (14)
+## Regulation (10)
 
 - **FSC Mauritius** · найдено 2026-12-23 · [Early closure](https://www.fscmauritius.org/media/35wdm30k/early-closure.pdf)
 - **FSC Mauritius** · найдено 2026-12-23 · [Communiqué rulesforcomplaintshandling](https://www.fscmauritius.org/media/nqsf3kwa/communiqué_rulesforcomplaintshandling.pdf)
@@ -26,10 +23,6 @@
 - **ESMA News** · 2026-12-18 · [ESMA consults on strengthening CSD default management](https://www.esma.europa.eu/press-news/esma-news/esma-consults-strengthening-csd-default-management)
 - **ICMA** · 2026-12-18 · [ICMA and ISLA Welcome Finalised U.S. Basel III Rules Recognising Modular Cross-Product Netting](https://www.icmagroup.org/News/news-in-brief/icma-and-isla-welcome-finalised-u-s-basel-iii-rules-recognising-modular-cross-product-netting)
 - **ESMA News** · 2026-12-18 · [New Q&As available](https://www.esma.europa.eu/press-news/esma-news/new-qas-available-28)
-- **FSC Mauritius** · найдено 2026-12-17 · [Securities complaints handling by investment dealers rules 2026](https://www.fscmauritius.org/media/alkmvjae/securities-complaints-handling-by-investment-dealers-rules-2026.pdf)
-- **ESMA News** · 2026-12-16 · [ESMA signs Memorandum of Understanding with the International Financial Services Centres Authority](https://www.esma.europa.eu/press-news/esma-news/esma-signs-memorandum-understanding-international-financial-services-centres)
-- **ESMA News** · 2026-12-16 · [EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process](https://www.esma.europa.eu/press-news/esma-news/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their)
-- **ESMA News** · 2026-12-16 · [ESMA strengthens risk-based supervision to support simplification across the EU](https://www.esma.europa.eu/press-news/esma-news/esma-strengthens-risk-based-supervision-support-simplification-across-eu)
 
 ## Digital Assets (4)
 
