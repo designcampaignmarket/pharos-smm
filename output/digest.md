@@ -1,4 +1,4 @@
-# Pharos Global — мониторинг · 2026-12-26 23:43 UTC
+# Pharos Global — мониторинг · 2026-12-27 05:53 UTC
 
 Новых в этом запуске: **0**
 
@@ -10,7 +10,7 @@
 - **ECB** · 2026-12-21 · [Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html)
 - **ECB** · 2026-12-21 · [Philip R. Lane: The December 2026 monetary policy decision](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf)
 
-## Regulation (9)
+## Regulation (7)
 
 - **FSC Mauritius** · найдено 2026-12-23 · [Early closure](https://www.fscmauritius.org/media/35wdm30k/early-closure.pdf)
 - **FSC Mauritius** · найдено 2026-12-23 · [Communiqué rulesforcomplaintshandling](https://www.fscmauritius.org/media/nqsf3kwa/communiqué_rulesforcomplaintshandling.pdf)
@@ -19,8 +19,6 @@
 - **ESMA News** · 2026-12-21 · [ESMA publishes updated guidance on MiFIR transparency requirements](https://www.esma.europa.eu/press-news/esma-news/esma-publishes-updated-guidance-mifir-transparency-requirements)
 - **ESMA News** · 2026-12-21 · [MMF stress test parameters now available](https://www.esma.europa.eu/press-news/esma-news/mmf-stress-test-parameters-now-available)
 - **ESMA News** · 2026-12-21 · [ESMA consults on simpler rules for CCP resolution colleges and resolution plans](https://www.esma.europa.eu/press-news/esma-news/esma-consults-simpler-rules-ccp-resolution-colleges-and-resolution-plans)
-- **ESMA News** · 2026-12-18 · [ESMA consults on strengthening CSD default management](https://www.esma.europa.eu/press-news/esma-news/esma-consults-strengthening-csd-default-management)
-- **ICMA** · 2026-12-18 · [ICMA and ISLA Welcome Finalised U.S. Basel III Rules Recognising Modular Cross-Product Netting](https://www.icmagroup.org/News/news-in-brief/icma-and-isla-welcome-finalised-u-s-basel-iii-rules-recognising-modular-cross-product-netting)
 
 ## Digital Assets (1)
 
