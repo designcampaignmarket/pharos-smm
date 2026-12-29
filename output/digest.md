@@ -1,24 +1,17 @@
-# Pharos Global — мониторинг · 2026-12-28 19:09 UTC
+# Pharos Global — мониторинг · 2026-12-29 03:01 UTC
 
 Новых в этом запуске: **0**
 
-## Markets & Macro (5)
+## Markets & Macro (2)
 
 - **ECB** · 2026-12-24 · [Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html)
 - **Federal Reserve** · 2026-12-21 · [Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm)
-- **ECB** · 2026-12-21 · [ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html)
-- **ECB** · 2026-12-21 · [Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html)
-- **ECB** · 2026-12-21 · [Philip R. Lane: The December 2026 monetary policy decision](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf)
 
-## Regulation (7)
+## Regulation (3)
 
 - **FSC Mauritius** · найдено 2026-12-23 · [Early closure](https://www.fscmauritius.org/media/35wdm30k/early-closure.pdf)
 - **FSC Mauritius** · найдено 2026-12-23 · [Communiqué rulesforcomplaintshandling](https://www.fscmauritius.org/media/nqsf3kwa/communiqué_rulesforcomplaintshandling.pdf)
 - **ESMA News** · 2026-12-22 · [Joint Board of Appeal dismisses InterXion HeadQuarters B.V.’s appeal against the ESAs on DORA designation](https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-interxion-headquarters-bvs-appeal-against-esas)
-- **FSC Mauritius** · найдено 2026-12-21 · [Advert analyst dec 2026](https://www.fscmauritius.org/media/2q3jcpek/advert_analyst-dec-2026.pdf)
-- **ESMA News** · 2026-12-21 · [ESMA publishes updated guidance on MiFIR transparency requirements](https://www.esma.europa.eu/press-news/esma-news/esma-publishes-updated-guidance-mifir-transparency-requirements)
-- **ESMA News** · 2026-12-21 · [MMF stress test parameters now available](https://www.esma.europa.eu/press-news/esma-news/mmf-stress-test-parameters-now-available)
-- **ESMA News** · 2026-12-21 · [ESMA consults on simpler rules for CCP resolution colleges and resolution plans](https://www.esma.europa.eu/press-news/esma-news/esma-consults-simpler-rules-ccp-resolution-colleges-and-resolution-plans)
 
 ## Digital Assets (1)
 
