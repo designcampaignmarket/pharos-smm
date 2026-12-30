@@ -1,11 +1,10 @@
-# Pharos Global — мониторинг · 2026-12-29 22:15 UTC
+# Pharos Global — мониторинг · 2026-12-30 06:39 UTC
 
 Новых в этом запуске: **0**
 
-## Markets & Macro (2)
+## Markets & Macro (1)
 
 - **ECB** · 2026-12-24 · [Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html)
-- **Federal Reserve** · 2026-12-21 · [Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm)
 
 ## Regulation (3)
 
