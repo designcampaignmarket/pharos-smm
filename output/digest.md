@@ -1,9 +1,10 @@
-# Pharos Global — мониторинг · 2026-12-30 16:14 UTC
+# Pharos Global — мониторинг · 2026-12-30 22:14 UTC
 
-Новых в этом запуске: **0**
+Новых в этом запуске: **1**
 
-## Markets & Macro (1)
+## Markets & Macro (2)
 
+- **Federal Reserve** · 2026-12-30 · [Minutes of the Federal Open Market Committee, December 8-9, 2026](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm) 🆕
 - **ECB** · 2026-12-24 · [Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html)
 
 ## Regulation (3)
