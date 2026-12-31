@@ -1,4 +1,4 @@
-# Ошибки доступа · 2026-12-30 22:14 UTC
+# Ошибки доступа · 2026-12-31 06:35 UTC
 
 - **Bank of Mauritius** — robots.txt не читается — ручной мониторинг → проверить вручную: https://www.bom.mu/
 - **IEA** — HTTPError: 403 Client Error: Forbidden for url: https://www.iea.org/news → проверить вручную: https://www.iea.org/news
